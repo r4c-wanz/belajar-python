@@ -1,0 +1,13 @@
+namaPembeli = str(input("Masukan Nama Pembeli : "))
+kodeBarang = str(input("Masukan Kode Barang : "))
+namaBarang = str(input("Masukan Nama Barang : "))
+hargaBarang = int(input("Masukan Harga barang : Rp "))
+jumlahBarang = int(input("Masukan Jumlah Barang : "))
+
+print("\n")
+print("Nama Pembeli :", namaPembeli)
+print("Kode Barang :", kodeBarang)
+print("Nama Barang :", namaBarang)
+print("Harga Barang : Rp", '{:,}'.format(hargaBarang))
+print("Jumlah Barang :", jumlahBarang)
+print("Total Harga : Rp", '{:,}'.format(hargaBarang * jumlahBarang))
